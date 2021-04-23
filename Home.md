@@ -1,1 +1,1 @@
-Welcome to the BD-Bank-List wiki!
+Bank list of those who operate their service in Bangladesh under the central bank of Bangladesh supervision.
